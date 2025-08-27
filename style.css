@@ -1,0 +1,134 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+h1{
+    background-color: black;
+    color: aqua;
+    text-align: center;
+    height: 5rem;
+    line-height: 5rem;
+}
+
+.choices{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 10rem;
+    gap: 10%;
+}
+
+
+.choice{
+    height: 10rem;
+    width: 160px;
+    display:contents;
+    justify-content:center;
+    align-items: center;
+    font-size: 2.5rem;
+    color: black;
+    object-fit: cover;
+    border-radius: 50%;
+    line-height: 2rem;
+
+}
+
+.img1 {
+    display: flex;
+    align-items: center;
+    
+
+}
+
+.img1:hover{
+    opacity: .5;
+    cursor: pointer;
+}
+
+.img2 {
+    display: flex;
+    align-items: center;
+    
+}
+
+.img2:hover{
+    opacity: .5;
+    cursor: pointer;
+}
+
+.img3 {
+    display: flex;
+    align-items: center;
+}
+
+.img3:hover{
+    opacity: .5;
+    cursor: pointer;
+}
+
+.score-bord{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15%;
+    line-height: 20px;
+    text-align: center;
+
+}
+
+.score-bord:hover{
+    opacity: .5;
+    cursor: pointer;
+}
+
+.score p {
+    font-size: 20px;
+}
+
+.msg-container { 
+    justify-content: center; 
+    align-items: center; 
+    line-height: 90px; 
+    text-align: center; 
+} 
+.msg-container:hover{ 
+    opacity: .5; 
+    cursor: pointer; 
+} 
+#msg{ 
+    background-color: rgb(9, 11, 11); 
+    color: aqua;
+    display: inline; 
+    font-size: 2rem; 
+    border-left-width: 6rem; 
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+    padding: 7px 10px;
+}
+
+.refresh-container{
+    align-items: center;
+    justify-content: center;
+    margin-top: 20px;
+    text-align: center;
+}
+#refresh-btn{
+    background-color: black;
+    color: aqua;
+    padding: 10px 20px;
+    font-size: 1.2rem;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#refresh-btn:hover {
+    background-color: aqua;
+    color: black;
+    opacity: .5; 
+    cursor: pointer; 
+}
